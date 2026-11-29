@@ -1,15 +1,15 @@
 # Cyberity
 
-**Cybersecurity Awareness and E-Learning Android Application**
+**Cybersecurity Learning Android Application**
 
-Cyberity is a Cavite State University capstone project designed to help students improve cybersecurity awareness through interactive lessons, quizzes, and practical simulations.
+Cyberity is a general cybersecurity learning app designed to help people build practical security skills through interactive lessons, quizzes, and simulations.
 
 ## Features
 
 - Six learning units covering cybersecurity fundamentals, account security, phishing and social engineering, malware, network security, and incident response
 - Interactive learning activities, quizzes, and simulations
 - Learning progress tracking, experience points, hints, hearts, and daily streaks
-- Student leaderboards and PDF completion certificates
+- Learner leaderboards and PDF completion certificates
 
 ## Technology
 
@@ -37,4 +37,4 @@ For academic or technical evaluations, contact the project team to arrange appro
 
 ## Project status
 
-Cyberity is an academic capstone application. Functionality and implementation may evolve during testing and evaluation.
+Cyberity is an independent learning application. Functionality and implementation may evolve during development and testing.
